@@ -21,7 +21,7 @@
         <div class="card shadow-sm card-coming mt-5">
           <div class="card-body text-center p-5">
             <div class="mb-4">
-              <h1 class="logo text-primary">Groupe Artios</h1>
+              <h1 class="logo text-primary">Groupe Artios Services</h1>
               <p class="text-muted">Interface en développement</p>
             </div>
             <h2 class="display-6">Bientôt disponible</h2>
